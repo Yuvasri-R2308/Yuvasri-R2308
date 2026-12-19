@@ -8,7 +8,7 @@
 
 </div>
 
-## 👩‍💻 About Me
+##  About Me
 
 - 🎓 B.Tech Information Technology (2024–2028)
 -  St. Joseph's College of Engineering, Chennai
@@ -17,7 +17,7 @@
 -  Currently developing my technical and research skills.
 - Chennai, India.
 
-## 🛠️ Technical Skills
+##  Technical Skills
 
 - **Languages:** Python, Java, C++
 - **Web:** HTML, CSS, JavaScript
@@ -25,7 +25,7 @@
 - **Database:** MySQL
 - **Tools:** Git, GitHub, API Integration
 
-## 🚀 My Projects
+##  My Projects
 
 ### 🛡️ SafeHer – AI Women's Safety Platform
 
@@ -35,7 +35,7 @@
 
 [🔗 View SafeHer](https://github.com/Yuvasri-R2308/SafeHer)
 
-### 💜 Ladybug – AI Mental Health Chatbot
+###  Ladybug – AI Mental Health Chatbot
 
 - AI-powered emotional support chatbot.
 - Designed for stress management.
@@ -43,7 +43,7 @@
 
 [🔗 View Ladybug](https://github.com/Yuvasri-R2308/LUNA)
 
-## 💼 Experience
+## Experience
 
 **Learn Flu | March–July 2025**
 - Developed a responsive e-commerce website using HTML, CSS and JavaScript.
@@ -51,7 +51,7 @@
 **Codebind Technology | June 2025**
 - Developed a Student Performance Prediction mini-project using Python and Machine Learning.
 
-## 🏆 Certifications
+##  Certifications
 
 - FIIT Certified Software Associate – C, C++ and Core Python.
 - AWS Academy Generative AI Foundation.
