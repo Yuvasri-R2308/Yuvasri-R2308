@@ -11,11 +11,11 @@
 ## 👩‍💻 About Me
 
 - 🎓 B.Tech Information Technology (2024–2028)
-- 🏫 St. Joseph's College of Engineering, Chennai
-- 🤖 Passionate about Artificial Intelligence and Machine Learning.
-- 💻 Interested in Software Development and Enterprise Applications.
-- 🌱 Currently developing my technical and research skills.
-- 📍 Chennai, India.
+-  St. Joseph's College of Engineering, Chennai
+-  Passionate about Artificial Intelligence and Machine Learning.
+-  Interested in Software Development and Enterprise Applications.
+-  Currently developing my technical and research skills.
+- Chennai, India.
 
 ## 🛠️ Technical Skills
 
